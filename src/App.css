@@ -1,0 +1,30 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* optional wrapper */
+.main {
+  flex: 1;
+}
+
+/* optional spacing helpers */
+.section {
+  padding: 80px 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* fallback button style if Tailwind fails */
+.btn {
+  padding: 12px 24px;
+  border-radius: 999px;
+  background: #1f5e4b;
+  color: white;
+  font-weight: 600;
+}
